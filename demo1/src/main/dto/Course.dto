@@ -1,0 +1,12 @@
+export com.example.demo.models.Course
+ -> package com.example.demo.models.dto
+
+CourseView {
+    id
+    name
+    edu
+    type
+    price
+    duration
+}
+

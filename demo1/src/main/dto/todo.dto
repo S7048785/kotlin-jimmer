@@ -1,0 +1,10 @@
+export com.example.demo.models.Todos
+    -> package com.example.demo.dto
+
+input TodoInput {
+    title
+    description
+    completed
+    priority
+    dueDate
+}
